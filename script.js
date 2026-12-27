@@ -1,7 +1,7 @@
 const students = {
     ascs: ["Charlotte", "Cate", "Caroline", "Camden", "Cat", "Shae", "Maya", "Jackie", "Bella", "Yuri", "Adella", "Colette", "Abigail"],
     cs1: ["Evelyn", "Zoe", "Cyri", "Eva B", "Saige", "Eva F"],
-    art: ["Isla", "Ariana", "Nava", "Lotus", "Paris"],
+    art: ["Beatrix", "Marie", "Penelope", "Daisy", "Hazel", "Zoey", "Athena"],
     datascig: ["Nora", "Phoebe", "Camden", "Eva", "Sophie", "Paloma", "Bridgett", "Katie Ray", "Violet", "Darcy", "Bella", "Sarah", "Nicole", "Kylie", "Liv", "Abigail"],
     datascia: ["Gaia", "Ari", "Alex B", "Ashley", "Layla", "Clara", "Sophie", "Eliza", "Sloane", "Charlotte", "Shae", "Alex S", "Adella", "Chloe", "Snow"]
 };
